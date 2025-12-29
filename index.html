@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Role-Based Editor</title>
+
+    <!-- Froala Editor Styles -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/froala-editor@latest/css/froala_editor.pkgd.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/froala-editor@latest/css/froala_style.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Role-Based Editor Configuration Demo</h1>
+
+    <div class="login-section">
+      <h3>Select Your Role:</h3>
+      <button
+        onclick="login('instructor')"
+        style="background: #4caf50; color: white"
+      >
+        Login as Instructor
+      </button>
+      <button
+        onclick="login('student')"
+        style="background: #2196f3; color: white"
+      >
+        Login as Student
+      </button>
+      <button
+        onclick="login('commenter')"
+        style="background: #ff9800; color: white"
+      >
+        Login as Commenter
+      </button>
+
+      <div id="current-user" style="margin-top: 15px"></div>
+    </div>
+
+    <div id="editor-container">
+      <div id="editor">
+        <h2>Welcome to the EdTech Platform</h2>
+        <p>
+          This editor changes based on your role. Try logging in as different
+          users to see how the toolbar adapts!
+        </p>
+      </div>
+    </div>
+
+    <!-- Froala Editor JS -->
+    <script src="https://cdn.jsdelivr.net/npm/froala-editor@latest/js/froala_editor.pkgd.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>

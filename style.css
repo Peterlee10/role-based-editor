@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+.login-section {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 30px 0;
+}
+.user-badge {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 4px;
+  margin-right: 10px;
+  font-weight: bold;
+}
+.instructor {
+  background: #4caf50;
+  color: white;
+}
+.student {
+  background: #2196f3;
+  color: white;
+}
+.commenter {
+  background: #ff9800;
+  color: white;
+}
+#editor-container {
+  margin: 20px 0;
+  min-height: 300px;
+}
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
